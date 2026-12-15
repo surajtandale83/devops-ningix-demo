@@ -6,3 +6,5 @@ This project helap to niginx demo
 
 Sudo apt install nignix
 
+
+# Connect via ssh key
