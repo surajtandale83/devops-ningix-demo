@@ -1,8 +1,8 @@
-#Devops Ningix demo
+# Devops Niginx demo
 
 This project helap to niginx demo
 
-# Nignix installation seteps 
+# Nignix installation Setps 
 
 Sudo apt install nignix
 
